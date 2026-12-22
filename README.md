@@ -21,7 +21,8 @@ I also work across planning, design, operations, support, and marketing workflow
 
 ## Recent Focus
 
-- AX Engineer at Plaad: building CLI-specific AI harnesses, shared agent/skill workflows, PromptOps/evaluation systems, vector DB/RAG services, MCP/tool-calling flows, data collection pipelines, messenger agents, and operations automation.
+- Founder of Memoriz (memoriz.net): a couple app where the AI agent Riz turns date photos into shared records. Built solo with Flutter, FastAPI and GCP Cloud Run.
+- AX Engineer at Plaad (Jan–May 2026): building CLI-specific AI harnesses, shared agent/skill workflows, PromptOps/evaluation systems, vector DB/RAG services, MCP/tool-calling flows, data collection pipelines, messenger agents, and operations automation.
 - App Lead at XpertINC: led Flutter multi-platform apps for AI smart-glasses products across mobile, desktop, and glasses.
 - Project-based Flutter Consultant/App Lead: solved migration, architecture, multi-platform, real-time, and release automation problems across multiple domains.
 - Personal AX research: designing Multica-based agentic workflows for plan, design, develop, QA, deploy, and content/PPT automation.
